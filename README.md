@@ -44,3 +44,7 @@ Rows that fail validation appear in the rejected_rows table with a reason.
 ## Limitations
 - The model is logistic regression on five features. It is a baseline, not a clinical tool.
 - Results on synthetic data show the pipeline works. They say nothing about real outcomes.
+## Dashboard preview
+![Garbha Analytics dashboard](docs/garbha-dashboard.png)
+
+Synthetic demo data. Not clinical evidence.
