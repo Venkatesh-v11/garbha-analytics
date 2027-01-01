@@ -1,0 +1,8 @@
+# Python and tooling
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Never commit real patient data. Only synthetic or de-identified, licensed files belong here.
+data/raw/licensed_*

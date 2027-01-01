@@ -1,0 +1,6 @@
+item,value
+rows_in,3010.0
+rows_valid,2940.0
+rows_rejected,60.0
+duplicates_removed,10.0
+success_rate_pct,57.7

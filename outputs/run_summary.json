@@ -1,0 +1,22 @@
+{
+  "data_quality": {
+    "rows_in": 3010,
+    "rows_valid": 2940,
+    "rows_rejected": 60,
+    "duplicates_removed": 10,
+    "success_rate_pct": 57.7
+  },
+  "metrics": {
+    "test_cases": 588,
+    "accuracy": 0.6768707482993197,
+    "precision": 0.6935064935064935,
+    "recall": 0.7876106194690266,
+    "roc_auc": 0.730686758834749,
+    "true_positive": 267,
+    "true_negative": 131,
+    "false_positive": 118,
+    "false_negative": 72,
+    "cv_auc_mean": 0.7171642410574159,
+    "cv_auc_std": 0.010983674816890852
+  }
+}
